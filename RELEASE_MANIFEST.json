@@ -1,0 +1,10 @@
+{
+  "assets": [
+    {
+      "file": "fm_comatcher_model.pth",
+      "run": "fm_comatcher",
+      "sha256": "e2ad139bcbbbf6cad635f2ab0d3de5e83dcd8e6ee9dc98078d906d2a0eceab0f",
+      "mb": 8.1
+    }
+  ]
+}
